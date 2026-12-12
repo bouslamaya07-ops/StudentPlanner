@@ -1,0 +1,5 @@
+/build/
+*.class
+*.war
+.DS_Store
+Thumbs.db
